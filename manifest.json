@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "CBOSS xUI",
+  "version": "1.0",
+  "description": "Tema Minimalis CBOSS",
+  "content_scripts": [
+    {
+      "matches": ["https://cboss.kreditpintar.com/*"],
+      "css": ["style.css"]
+    }
+  ]
+}

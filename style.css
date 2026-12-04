@@ -1,0 +1,84 @@
+@font-face {
+  font-family: 'SF Pro Custom';
+  src: url('https://cdn.jsdelivr.net/gh/ryunze/randomassets@main/fonts/sf-uitext/SFUIText-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    font-family: 'SF Pro Custom', monospace !important;
+}
+
+#watermark { display: none !important; }
+
+html, body, .app-wrapper, .main-content {
+    background: #ececec !important;
+}
+
+.el-button { border-radius: 18px !important; }
+
+/* Hide */
+#pane-Case hr,
+#pane-Case .case-center div .el-card.box-card.is-always-shadow,
+#pane-Case .el-row.is-justify-end.is-align-middle.el-row--flex,
+#pane-Case .el-row.is-justify-space-between.el-row--flex button:nth-child(6),
+#pane-Case .el-row.is-justify-space-between.el-row--flex button:nth-child(7),
+.note-entry.note-entry--empty,
+.collection-notes-root
+{
+    display: none !important;
+}
+
+/* Hide Task Tabs */
+.task-page [aria-controls="pane-KPI Visual"],
+.task-page #tab-CallData,
+.task-page #tab-call-records,
+.task-page #tab-fc-submit-record,
+.el-tabs__nav-wrap:after
+{
+    display: none !important;
+}
+
+/* @Report */
+.notification-wrapper, .network-dialog { display: none !important; }
+div[data-v-b186a8c0], div[data-v-7f9d5ea4] { display: none !important; }
+.tips { display: none; }
+.card-border { border-top: 0 !important; }
+.user-info { gap: 10px !important; }
+.user-info div { margin: 0 !important; }
+.header-top { margin-bottom: 10px !important; }
+
+/* Hide Dial Panel */
+.dial-panel { display: none !important; }
+
+/* Reset Margin */
+.box-card[data-v-26b74ed0] {
+    margin-top: 0 !important;
+}
+
+/* #Dashboard */
+#pane-Dashboard .ivu-page, #pane-Dashboard hr { display: none; }
+#pane-RepaymentRecord .footer { border-top: 0 !important; }
+
+/* Set Rounded */
+.el-card.box-card.is-always-shadow, .el-card.is-always-shadow, .el-collapse-item__wrap, .el-card__body {
+    border-radius: 15px !important;
+    overflow: hidden !important;
+}
+
+/* Set Box Shadow */
+.report-wrapper .el-card.is-always-shadow {
+    box-shadow: 0 0 18px rgba(0, 0, 0, .1) !important;
+}
+
+/* @Login */
+.login-container {
+    width: 360px !important;
+    min-height: auto !important;
+    box-shadow: 0 0 18px rgba(0, 0, 0, .1) !important;
+    border-radius: 14px !important;
+}
+.login-container .left {
+    display: none !important;
+}

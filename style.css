@@ -84,7 +84,10 @@ div[data-v-b186a8c0], div[data-v-7f9d5ea4] { display: none !important; }
 }
 
 /* @Task */
-/*
+div#pane-Case table thead tr th:nth-child(1),
+div#pane-Case table tbody tr td:nth-child(1),
+div#pane-Case table thead tr th:nth-child(2),
+div#pane-Case table tbody tr td:nth-child(2),
 div#pane-Case table thead tr th:nth-child(6),
 div#pane-Case table tbody tr td:nth-child(6),
 div#pane-Case table thead tr th:nth-child(8),
@@ -109,4 +112,10 @@ div#pane-Case table thead tr th:nth-child(20),
 div#pane-Case table tbody tr td:nth-child(20) {
     display: none !important;
 }
-*/
+
+.el-table--scrollable-x .el-table__body-wrapper, .el-table__header-wrapper {
+    overflow-x: hidden !important;
+}
+
+col { width: auto !important; }
+table, th, td { width: 100% !important; text-align: center !important; }

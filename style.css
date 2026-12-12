@@ -113,9 +113,25 @@ div#pane-Case table tbody tr td:nth-child(20) {
     display: none !important;
 }
 
-.el-table--scrollable-x .el-table__body-wrapper, .el-table__header-wrapper {
+#pane-Case .el-table--scrollable-x .el-table__body-wrapper, .el-table__header-wrapper {
     overflow-x: hidden !important;
 }
 
-col { width: auto !important; }
-table, th, td { width: 100% !important; text-align: center !important; }
+#pane-Case col { width: auto !important; }
+#pane-Case table, th, td { width: 100% !important; text-align: center !important; }
+
+#pane-Case .el-table .cell, .ivu-table-cell {
+-webkit-box-sizing: border-box;
+    white-space: unset !important;
+    word-break: unset !important;
+    line-height: inherit !important;
+}
+
+/* Custom Case Gif */
+#pane-Case img#mygif {
+    width: 128px;
+    position: absolute;
+    right: 0;
+    /* top: 30px; */
+    z-index: 0;
+}

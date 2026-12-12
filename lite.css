@@ -1,0 +1,91 @@
+/* @task */
+#pane-Case hr,
+#pane-Case .case-center div .el-card.box-card.is-always-shadow,
+#pane-Case .el-row.is-justify-end.is-align-middle.el-row--flex,
+#pane-Case .el-row.is-justify-space-between.el-row--flex button:nth-child(6),
+#pane-Case .el-row.is-justify-space-between.el-row--flex button:nth-child(7),
+.note-entry.note-entry--empty,
+.collection-notes-root
+{
+    display: none !important;
+}
+
+header .header-left span:nth-child(2),
+header .header-left .provider-buttons,
+header i.ivu-icon.ivu-icon-ios-contact-outline {
+    display: none !important;
+}
+
+/* #sidebar */
+aside.el-aside.sidebar .logo,
+.logo #language
+{
+    display: none; !important;
+}
+
+aside.el-aside.sidebar {
+    padding: 1rem .5rem !important;
+}
+
+/* @task: case table */
+div#pane-Case table thead tr th:nth-child(1),
+div#pane-Case table tbody tr td:nth-child(1),
+div#pane-Case table thead tr th:nth-child(2),
+div#pane-Case table tbody tr td:nth-child(2),
+div#pane-Case table thead tr th:nth-child(6),
+div#pane-Case table tbody tr td:nth-child(6),
+div#pane-Case table thead tr th:nth-child(8),
+div#pane-Case table tbody tr td:nth-child(8),
+div#pane-Case table thead tr th:nth-child(10),
+div#pane-Case table tbody tr td:nth-child(10),
+div#pane-Case table thead tr th:nth-child(12),
+div#pane-Case table tbody tr td:nth-child(12),
+div#pane-Case table thead tr th:nth-child(13),
+div#pane-Case table tbody tr td:nth-child(13),
+div#pane-Case table thead tr th:nth-child(14),
+div#pane-Case table tbody tr td:nth-child(14),
+div#pane-Case table thead tr th:nth-child(15),
+div#pane-Case table tbody tr td:nth-child(15),
+div#pane-Case table thead tr th:nth-child(16),
+div#pane-Case table tbody tr td:nth-child(16),
+div#pane-Case table thead tr th:nth-child(18),
+div#pane-Case table tbody tr td:nth-child(18),
+div#pane-Case table thead tr th:nth-child(19),
+div#pane-Case table tbody tr td:nth-child(19),
+div#pane-Case table thead tr th:nth-child(20),
+div#pane-Case table tbody tr td:nth-child(20) {
+    display: none !important;
+}
+
+/* @task: case tabs */
+.task-page [aria-controls="pane-KPI Visual"],
+.task-page #tab-CallData,
+.task-page #tab-call-records,
+.task-page #tab-fc-submit-record,
+.el-tabs__nav-wrap:after
+{
+    display: none !important;
+}
+
+#pane-Dashboard .ivu-page, #pane-Dashboard hr { display: none; }
+#pane-RepaymentRecord .footer { border-top: 0 !important; }
+
+/* @login */
+.login-container {
+    width: 360px !important;
+    min-height: auto !important;
+    box-shadow: 0 0 18px rgba(0, 0, 0, .1) !important;
+    border-radius: 14px !important;
+}
+
+.login-container .left {
+    display: none !important;
+}
+
+/* dial panel hide */
+.dial-panel { display: none !important; }
+
+/* @report */
+.tips { display: none; }
+.notification-wrapper, .network-dialog { display: none !important; }
+div[data-v-b186a8c0], div[data-v-7f9d5ea4] { display: none !important; }

@@ -1,13 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "CBOSS xUI",
+  "name": "CBOSSxUI Aurora Theme",
   "version": "1.0",
   "description": "Tema Minimalis CBOSS",
   "content_scripts": [
     {
       "matches": ["https://cboss.kreditpintar.com/*"],
-      "css": ["style.css"],
-      "js": ["script.js"]
+      "css": ["lite.css", "style.css"]
     }
   ]
 }
